@@ -1,0 +1,8 @@
+openai==1.29.0
+python-dotenv==1.0.1
+requests==2.31.0
+beautifulsoup4==4.12.3
+markdown==3.5.2
+reportlab==4.2.0
+tenacity==8.2.3
+pydantic==1.10.13

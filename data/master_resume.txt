@@ -1,0 +1,75 @@
+Yalin Yan
+
+Sunnyvale, CA | 646-824-1037 | aliceyan10021@gmail.com
+
+Summary
+
+Software Engineer with 5 years of experience in distributed systems, cloud-native infrastructure, and data platforms. Experienced in integrating LLM-based semantic processing into production pipelines to transform unstructured data into structured, actionable insights. Proficient in Python, Go, Kubernetes, and AWS, with a proven ability to build scalable, reliable systems and optimize performance at scale.
+
+Professional Experience
+
+Samsung Research America Inc | Software Engineer Mar 2025 - Present
+
+• Go, gRPC, Kubernetes, LLM(OpenAI API, Prompt engineering), AI agent, Helm, Docker, AWS (EMR/EKS), MariaDB, Temporal, Prometheus, Grafana, Ansible, Distributed Systems
+
+• Built a LLM-powered log processing pipeline, enhanced with an AI agent layer (skills.md-defined tools) to orchestrate parsing, validation, and schema normalization, transforming high-volume unstructured logs into structured monitoring data with reliable fallback mechanisms
+
+• Optimized autoscaler and cluster management APIs through performance optimization techniques such as improved concurrent request handling and elimination of redundant runtime calls, increasing API throughput by 20% under load testing
+
+• Improved reliability and correctness of distributed cluster management APIs by implementing runtime state validation and service-level health checks, raised API SLA to 99.9%
+
+• Implemented and maintained Temporal-based workflows to coordinate multi-step distributed cluster operations with retry and failure recovery guarantees, enhancing deployment pipelines and reliability
+
+• Enhanced observability for cloud-native APIs by integrating Prometheus metrics and Grafana dashboards, enabling proactive monitoring and faster production diagnostics
+
+• Strengthened code reliability with unit tests covering edge cases and integration points, improving debugging efficiency and achieving 90%+ test coverage
+
+TAWA Services Inc. | Software Engineer Nov 2023 - Feb 2025
+
+• Python, Algorithms, ML, Spark, Java, Distributed Systems, Flink, Apache Kafka, Airflow, ClickHouse, AWS (S3, Glue, Lambda, EMR), PostgreSQL
+
+• Owned and architected data infrastructure and pipelines end-to-end, demonstrating architectural design and scalable systems design skills
+
+• Designed and implemented a scalable recommendation system for personalized ranking, including feature pipeline development, model training workflows, and distributed batch processing, leveraging AI development and machine learning to increase user engagement by 40% and revenue by 25%
+
+• Owned the company-wide data warehouse architecture and data modeling; built a cloud data warehouse on AWS supporting multi-petabyte scale, led migration of 200+ on-premise data sources to the cloud, and reduced ETL latency by 50%
+
+• Designed and implemented a Python automation service to validate and reconcile discount data workflows, reduced operational overhead by 20+ hours per week
+
+Paypal Inc. (Via Baanyan Software Services Inc.) | Software Engineer Jun 2021 - Jul 2023
+
+• Python, Spark, PySpark, SQL, Jenkins, Terraform, Tableau
+
+• Designed and implemented statistical threshold-based fraud detection algorithms using machine learning to power a payment alerting system, improving detection accuracy and increasing operational efficiency by 50%; built automated monitoring workflows reducing annual costs by ~$1M
+
+• Optimized ETL for data cleaning and processing for an insurance client, cut query times by 40% and visualized the results in Tableau
+
+• Automated CI/CD workflows with Jenkins and Terraform, integrating deployment pipelines to reduce deployment time by 30% and save 10+ manual hours per week
+
+• Evaluated GCP BigQuery as a migration target for on-premise data sources, assessed schema design and cost.
+
+Education
+
+Yeshiva University | Master of Science, Data Analytics and Visualization (Data Science)
+
+Skills and Interests
+
+New York, NY 2019 - 2021
+
+• Programming: Python, Golang, Java, C++, Scala
+
+• Distributed Systems: gRPC, Kubernetes, Microservices
+
+• Databases: SQL, MySQL, PostgreSQL, ClickHouse, MariaDB, InfluxDB
+
+• Big Data: Spark, PySpark, Kafka, Hadoop
+
+• CI/CD, Deployment & Automation: Jenkins, Terraform, CloudFormation, Deployment Pipelines
+
+• Cloud: AWS (EKS, EMR, S3, Lambda), GCP
+
+• Other Skills: Version Control (Git), Project Management (Jira, Confluence), Monitoring and Logging (Grafana, Splunk), Debugging
+
+• Software Architecture & Design: Software Development, Architectural Design, Scalable Systems Design
+
+• AI & LLM: Semantic parsing, AI Agent, LLM(OpenAI API)

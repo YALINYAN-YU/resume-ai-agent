@@ -1,0 +1,28 @@
+Tailor the master resume for this job using only truthful content from the master resume.
+
+Rules from skills/SKILL.md (follow strictly):
+---
+{skill_rules}
+---
+
+Job description:
+---
+{job_description}
+---
+
+JD analysis:
+---
+{jd_analysis}
+---
+
+Resume vs JD match notes:
+---
+{resume_match}
+---
+
+Master resume (source of truth for facts):
+---
+{master_resume}
+---
+
+Output a single **Markdown** document suitable as a resume: clear headings (e.g. # Name, ## Summary, ## Experience, ## Education, ## Skills). Use bullets under roles. Do not include analysis or meta-commentary in the output—only the tailored resume.

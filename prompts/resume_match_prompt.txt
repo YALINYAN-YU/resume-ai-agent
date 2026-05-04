@@ -1,0 +1,23 @@
+You are given a master resume, a job description, and a structured JD analysis.
+
+Master resume:
+---
+{master_resume}
+---
+
+Job description:
+---
+{job_description}
+---
+
+JD analysis:
+---
+{jd_analysis}
+---
+
+Output:
+1. **Strong fits** — Bullets: resume lines that align well with the JD.
+2. **Gaps or weak ties** — Bullets: JD asks that the resume does not clearly show (do not invent experience).
+3. **Rephrase opportunities** — Bullets: existing bullets that could be reframed using JD vocabulary without changing facts.
+
+Keep it actionable for a resume rewrite. Do not fabricate qualifications.

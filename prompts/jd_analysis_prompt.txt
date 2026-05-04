@@ -1,0 +1,12 @@
+Analyze the following job description. Produce concise sections:
+
+1. **Role summary** — One short paragraph.
+2. **Must-have skills** — Bullet list (hard skills, tools, domains).
+3. **Nice-to-have** — Bullet list if implied.
+4. **Responsibilities themes** — Grouped bullets (what they will actually do).
+5. **Keywords for ATS** — Comma-separated list of important terms to mirror where honest.
+
+Job description:
+---
+{job_description}
+---
