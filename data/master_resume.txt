@@ -7,8 +7,7 @@ Summary
 Software Engineer with 5 years of experience in distributed systems, cloud-native infrastructure, and data platforms. Experienced in integrating LLM-based semantic processing into production pipelines to transform unstructured data into structured, actionable insights. Proficient in Python, Go, Kubernetes, and AWS, with a proven ability to build scalable, reliable systems and optimize performance at scale.
 
 Professional Experience
-
-Samsung Research America Inc | Software Engineer Mar 2025 - Present
+Joyent Inc., Samsung Research America Inc | Software Engineer Mar 2025 - Present
 
 • Go, gRPC, Kubernetes, LLM(OpenAI API, Prompt engineering), AI agent, Helm, Docker, AWS (EMR/EKS), MariaDB, Temporal, Prometheus, Grafana, Ansible, Distributed Systems
 
